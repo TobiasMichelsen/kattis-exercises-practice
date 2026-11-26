@@ -41,7 +41,7 @@ def calc_median(A):
     else:
         return str(sorted_A[n // 2 - 1]) + " " + str(sorted_A[n // 2])
 
-
+    
 def sorted_array(A):
     sorted_A = sorted(A)
     for i in sorted_A:
